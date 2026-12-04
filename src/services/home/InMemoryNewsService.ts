@@ -22,16 +22,6 @@ export class NewsMaster {
 
 const newsMasterData: NewsMaster[] = [
     new NewsMaster({
-        text: TranslatableValues.create([
-            ['ja', '2026-11-01 新曲 唱命'],
-            ['en', '2026-11-01 New single "Shomei"'],
-        ]),
-        links: [
-            LinkMaster.createForTuneCore({id: 'AQz6ucUD'}),
-            LinkMaster.createMusicVideoOnYouTube({id: 'vOLnvszCKcQ'}),
-        ],
-    }),
-    new NewsMaster({
         text: TranslatableValues.createUnifiedStatement('2026-11-08 ぶいかふぇ♪文化祭ライブ2026 DAY.2 第一部'),
         links: [
             new LinkMaster({
@@ -41,21 +31,6 @@ const newsMasterData: NewsMaster[] = [
                 ]),
                 url: TranslatableValues.createUnifiedStatement('https://jcm-event.bitfan.id/events/22326'),
             })
-        ],
-    }),
-    new NewsMaster({
-        text: TranslatableValues.create([
-            ['ja', '2026-11-29 ぶいかるライブ！'],
-            ['en', '2026-11-29 BUIKARU Live!'],
-        ]),
-        links: [
-            new LinkMaster({
-                name: TranslatableValues.create([
-                    ['ja', '現地 (秋葉原UDX前 サボニウス広場) 観覧無料'],
-                    ['en', 'Venue (Akihabara UDX Savonius Plaza) Free admission']
-                ]),
-                url: TranslatableValues.createUnifiedStatement('https://x.com/shabefes/status/2121921156592877785'),
-            }),
         ],
     }),
     new NewsMaster({

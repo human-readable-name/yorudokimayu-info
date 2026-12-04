@@ -1150,6 +1150,10 @@ const eventHistoryMasterData: EventHistoryMaster[] = [
                     ['en', 'Report on Echo Line'],
                 ])
             }),
+            new LinkMaster({
+                url: TranslatableValues.createUnifiedStatement('https://youtu.be/j6Dc8T6gJHU'),
+                name: TranslatableValues.createUnifiedStatement('Digest movie'),
+            }),
         ],
     }),
     new EventHistoryMaster({
@@ -1184,6 +1188,13 @@ const eventHistoryMasterData: EventHistoryMaster[] = [
                 url: TranslatableValues.createUnifiedStatement('https://jcm-event.bitfan.id/events/22326'),
             })
         ],
+    }),
+    new EventHistoryMaster({
+        date: new Date('2026-11-29'),
+        name: TranslatableValues.create([
+            ['ja', 'ぶいかるライブ！'],
+            ['en', 'BUIKARU Live!'],
+        ]),
     }),
 ];
 
