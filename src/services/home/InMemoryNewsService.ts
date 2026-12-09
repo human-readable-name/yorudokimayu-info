@@ -22,18 +22,6 @@ export class NewsMaster {
 
 const newsMasterData: NewsMaster[] = [
     new NewsMaster({
-        text: TranslatableValues.createUnifiedStatement('2026-11-08 ぶいかふぇ♪文化祭ライブ2026 DAY.2 第一部'),
-        links: [
-            new LinkMaster({
-                name: TranslatableValues.create([
-                    ['ja', '現地 (文化放送メディアプラスホール) / 配信 (bitfan) チケット'],
-                    ['en', 'Venue (JOQR Media Plus Hall) / Streaming (bitfan) ticket'],
-                ]),
-                url: TranslatableValues.createUnifiedStatement('https://jcm-event.bitfan.id/events/22326'),
-            })
-        ],
-    }),
-    new NewsMaster({
         text: TranslatableValues.create([
             ['ja', '2026-12-13 箱乃なかみ×KiMAYU 2MAN LIVE 「CROSS HEAD SHOT」'],
             ['en', '2026-12-13 HakonoNakami and KiMAYU joint concert "CROSS HEAD SHOT"'],
@@ -53,6 +41,21 @@ const newsMasterData: NewsMaster[] = [
                 ]),
                 url: TranslatableValues.createUnifiedStatement('https://www.stream-ticket.com/events/detail/3002.html'),
             }),
+        ],
+    }),
+    new NewsMaster({
+        text: TranslatableValues.create([
+            ['ja', '2027-02-28 ぶいかふぇ♪vol.358'],
+            ['en', '2027-02-28 Vcafe vol.358'],
+        ]),
+        links: [
+            new LinkMaster({
+                url: TranslatableValues.createUnifiedStatement('https://jcm-event.bitfan.id/events/25537'),
+                name: TranslatableValues.create([
+                    ['ja', '現地 (LIVE SPACE Q) / 配信 (bitfan) チケット'],
+                    ['en', 'Venue (LIVE SPACE Q) / Streaming (bitfan) ticket'],
+                ]),
+            })
         ],
     }),
 ];
