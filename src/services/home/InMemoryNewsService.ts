@@ -45,6 +45,21 @@ const newsMasterData: NewsMaster[] = [
     }),
     new NewsMaster({
         text: TranslatableValues.create([
+            ['ja', '2027-02-28 ぶいかふぇ♪vol.349 『High ResoniX 1st GIG』'],
+            ['en', '2027-02-28 Vcafe vol.349 "High ResoniX 1st GIG"'],
+        ]),
+        links: [
+            new LinkMaster({
+                url: TranslatableValues.createUnifiedStatement('https://jcm-event.bitfan.id/events/25706'),
+                name: TranslatableValues.create([
+                    ['ja', '現地 (LIVE SPACE Q) / 配信 (bitfan) チケット'],
+                    ['en', 'Venue (LIVE SPACE Q) / Streaming (bitfan) ticket'],
+                ]),
+            })
+        ],
+    }),
+    new NewsMaster({
+        text: TranslatableValues.create([
             ['ja', '2027-02-28 ぶいかふぇ♪vol.358'],
             ['en', '2027-02-28 Vcafe vol.358'],
         ]),
