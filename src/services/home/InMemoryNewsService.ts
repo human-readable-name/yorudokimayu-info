@@ -45,8 +45,8 @@ const newsMasterData: NewsMaster[] = [
     }),
     new NewsMaster({
         text: TranslatableValues.create([
-            ['ja', '2027-02-28 ぶいかふぇ♪vol.349 『High ResoniX 1st GIG』'],
-            ['en', '2027-02-28 Vcafe vol.349 "High ResoniX 1st GIG"'],
+            ['ja', '2027-02-07 ぶいかふぇ♪vol.349 『High ResoniX 1st GIG』'],
+            ['en', '2027-02-07 Vcafe vol.349 "High ResoniX 1st GIG"'],
         ]),
         links: [
             new LinkMaster({
