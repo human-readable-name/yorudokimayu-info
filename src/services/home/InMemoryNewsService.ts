@@ -23,28 +23,6 @@ export class NewsMaster {
 const newsMasterData: NewsMaster[] = [
     new NewsMaster({
         text: TranslatableValues.create([
-            ['ja', '2026-12-13 箱乃なかみ×KiMAYU 2MAN LIVE 「CROSS HEAD SHOT」'],
-            ['en', '2026-12-13 HakonoNakami and KiMAYU joint concert "CROSS HEAD SHOT"'],
-        ]),
-        links: [
-            new LinkMaster({
-                name: TranslatableValues.create([
-                    ['ja', '現地 (池袋周辺) チケット'],
-                    ['en', 'Venue (around Ikebukuro) ticket'],
-                ]),
-                url: TranslatableValues.createUnifiedStatement('https://tiget.net/events/521436'),
-            }),
-            new LinkMaster({
-                name: TranslatableValues.create([
-                    ['ja', '配信 (Streamticket) チケット'],
-                    ['en', 'Streaming (Streamticket) ticket']
-                ]),
-                url: TranslatableValues.createUnifiedStatement('https://www.stream-ticket.com/events/detail/3002.html'),
-            }),
-        ],
-    }),
-    new NewsMaster({
-        text: TranslatableValues.create([
             ['ja', '2027-02-07 ぶいかふぇ♪vol.349 『High ResoniX 1st GIG』'],
             ['en', '2027-02-07 Vcafe vol.349 "High ResoniX 1st GIG"'],
         ]),

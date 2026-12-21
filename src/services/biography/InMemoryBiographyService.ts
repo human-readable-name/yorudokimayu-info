@@ -1196,6 +1196,13 @@ const eventHistoryMasterData: EventHistoryMaster[] = [
             ['en', 'BUIKARU Live!'],
         ]),
     }),
+    new EventHistoryMaster({
+        date: new Date('2026-12-13'),
+        name: TranslatableValues.create([
+            ['ja', '箱乃なかみ×KiMAYU 2MAN LIVE 「CROSS HEAD SHOT」'],
+            ['en', 'HakonoNakami and KiMAYU joint concert "CROSS HEAD SHOT"'],
+        ]),
+    }),
 ];
 
 export const japaneseProfile: Profile = {
